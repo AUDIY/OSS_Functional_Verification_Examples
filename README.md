@@ -22,3 +22,15 @@ Examples of [functional verification with Verilator / SymbiYosys / EQY](https://
 
 ## License
 当リポジトリは[CERN OHL-P v2](https://gitlab.com/ohwr/project/cernohl/-/wikis/uploads/3eff4154d05e7a0459f3ddbf0674cae4/cern_ohl_p_v2.txt)でライセンスしますので、ライセンスの範囲でご自由にご利用ください。
+  
+Copyright AUDIY 2026 - 2027.
+
+This source describes Open Hardware and is licensed under the CERN-OHL-W v2
+
+You may redistribute and modify this documentation and make products using it under the terms of the CERN-OHL-W v2 (https://cern.ch/cern-ohl). 
+
+This documentation is distributed WITHOUT ANY EXPRESS OR IMPLIED WARRANTY, INCLUDING OF MERCHANTABILITY, SATISFACTORY QUALITY AND FITNESS FOR A PARTICULAR PURPOSE. Please see the CERN-OHL-W v2 for applicable conditions.
+
+Source location: https://github.com/AUDIY/FIR_x2
+
+As per CERN-OHL-W v2 section 4.1, should You produce hardware based on these sources, You must maintain the Source Location visible on the external case of the FIR_x2 or other product you make using this documentation.
